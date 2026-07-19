@@ -1,0 +1,213 @@
+body{
+    background-color: #FAFEFF;
+}
+
+a{
+    text-decoration: none;
+}
+
+/* =========================
+   ヘッダー
+========================= */
+
+header{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* =========================
+   プルダウン
+========================= */
+
+.dropdown{
+    position: relative;
+    width: 164px;
+}
+
+.dropdown-btn{
+    width: 100%;
+    height: 42px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #565656;
+    border-radius: 30px;
+
+    color: #565656;
+    cursor: pointer;
+    padding-left: 42px;
+    padding-right: 14px;
+}
+
+.dropdown-btn p{
+    font-size: 16px;
+}
+
+/* 矢印 */
+
+.dropdown-btn img{
+    width: 38px;
+    transition: .3s;
+}
+
+/* 開いた時 */
+
+.dropdown.active .dropdown-btn{
+    border-radius: 20px 20px 0 0;
+    border-bottom: none;
+}
+
+.dropdown.active .dropdown-btn img{
+    transform: rotate(180deg);
+}
+
+/* メニュー */
+
+.dropdown-menu{
+    position: absolute;
+    top: 42px;      /* ボタンの高さと同じ */
+    left: 0;
+    display: none;
+
+    width: 100%;
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+
+    background: #fff;
+
+    border: 1px solid #565656;
+    border-top: none;
+
+    border-radius: 0 0 20px 20px;
+
+    overflow: hidden;
+}
+
+.dropdown.active .dropdown-menu{
+    display: block;
+}
+
+/* メニュー項目 */
+
+.dropdown-menu li{
+    border-top: 1px solid #565656;
+}
+
+.dropdown-menu li:first-child{
+    border-top: 1px solid #565656;
+}
+
+.dropdown-menu li a{
+    display: block;
+    padding: 9px 14px 9px 0px;
+
+    text-align: center;
+    color: #565656;
+}
+
+.dropdown-menu li a:hover{
+    background: #EAF9FF;
+}
+
+/* =========================
+   ナビゲーション
+========================= */
+
+nav{
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    bottom: 30px;
+    width: 100%;
+    z-index: 100;
+}
+
+.nav_bar{
+    background-image: url("../img/nav.png");
+    background-position: center;
+    background-size: 100%;
+    width: 360px;
+    height: 67px;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 0 20px;
+}
+
+.nav_button a{
+    gap: 2px;
+    width: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 10px;
+    color: #97D4E1;
+}
+
+.nav_button img{
+    width: 32px;
+    height: 32px;
+}
+
+.nav_button:last-child p{
+    white-space: nowrap;
+}
+
+.nav_button a.post{
+    width: 53px;
+    height: 53px;
+    border-radius: 50%;
+    background: #fff;
+    margin-top: 0;
+    transform: translateY(-30px);
+}
+
+/* =========================
+   波
+========================= */
+
+.ocean{
+    position: relative;
+    width: 100%;
+    min-height: 2500px;
+    overflow: hidden;
+}
+
+.wave{
+    position: absolute;
+    left: 0;
+    width: 100%;
+    display: block;
+}
+
+.wave1{
+    top: 282px;
+    z-index: 1;
+}
+
+.wave2{
+    top: 314px;
+    z-index: 2;
+}
+
+.wave3{
+    top: 896px;
+    z-index: 3;
+}
+
+.wave4{
+    bottom: 0;
+    z-index: 4;
+}
+
+.contents{
+    position: relative;
+    z-index: 10;
+}
