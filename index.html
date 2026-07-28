@@ -4,12 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/ress.css">
+    <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/index.css">
     <title>HOME</title>
     <script src="js/header.js" defer></script>
+    <script src="js/fish.js" defer></script>
 </head>
 <body>
     <header>
+        <div class="header-left"></div>
         <div class="dropdown">
 
             <button type="button" class="dropdown-btn">
@@ -18,15 +21,20 @@
             </button>
 
                 <ul class="dropdown-menu">
-                    <li><a href="#">私の広場</a></li>
+                    <li><a href="mysea.html">私の広場</a></li>
                 </ul>
-
+        </div>
+        <div class="notification">
+            <a href="#">
+                <img src="img/notification.png" alt="">
+            </a>
+        </div>
     </header>
 
     <nav>
         <div class="nav_bar">
             <div class="nav_button">
-                <a href="#">
+                <a href="index.html">
                     <img src="img/sea.png" alt="広場">
                     <p>広場</p>
                 </a>
@@ -38,7 +46,7 @@
                 </a>
             </div>
             <div class="nav_button">
-                <a href="#" class="post">
+                <a href="post.html" class="post">
                     <img src="img/post.png" alt="投稿">
                 </a>
             </div>
@@ -57,14 +65,28 @@
         </div>
     </nav>
     <div class="ocean">
-
-        <img src="img/wave.png" class="wave wave1">
+        <div class="waveWrap">
+            <img src="img/wave.png" class="wave1" alt="">
+            <img src="img/wave2.png" class="wave1" alt="">
+        </div>
         <img src="img/top.png" class="wave wave2">
         <img src="img/medium.png" class="wave wave3">
         <img src="img/bottom.png" class="wave wave4">
+    </div>
 
-    <div class="contents">
-    <!-- 船や魚 -->
+    <div class="boat">
+        <img src="img/boat.png" class="boat-img" alt="船">
+        <div class="smokebox">
+            <img src="img/smoke.png" class="boat-smoke" alt="">
+            <p class="theme">今週のお題</p>
+            <p class="theme-title">最近ハマっているアーティストは？</p>
+        </div>
+    </div>
+
+    <div class="question-fishes">
+        <img src="img/fish/fish1.png" class="fish question-fish1" alt="">
+        <img src="img/fish/fish2.png" class="fish question-fish2" alt="">
+        <img src="img/fish/fish3.png" class="fish question-fish3" alt="">
     </div>
 
 </body>
