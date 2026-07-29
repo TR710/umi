@@ -232,7 +232,7 @@ nav{
     object-position: top left;
     object-fit: cover;
     transform: translateX(0);
-    animation: waveTopMove 3s linear infinite;
+    animation: waveTopMove 7s linear infinite;
 }
 
 .wave2{
@@ -251,7 +251,7 @@ nav{
 }
 
 
-@keyframes waveMove{
+/* @keyframes waveMove{
     0%{
         transform: translateX(0);
     }
@@ -259,7 +259,7 @@ nav{
     100%{
         transform: translateX(-30px);
     }
-}
+} */
 
 @keyframes waveTopMove{
     0%{
