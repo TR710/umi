@@ -1,6 +1,11 @@
 body{
     background-color: #FAFEFF;
+    font-family: "Kiwi Maru", serif;
+    font-weight: 400;
+    font-style: normal;
 }
+
+
 
 a{
     text-decoration: none;
@@ -119,6 +124,7 @@ header{
     
     text-align: center;
     color: #565656;
+    text-decoration: none;
 }
 
 .dropdown-menu li a:hover{
@@ -200,7 +206,7 @@ nav{
 .ocean{
     position: relative;
     width: 100%;
-    min-height: 2500px;
+    min-height: 2488px;
     overflow: hidden;
 }
 .waveWrap{
@@ -214,41 +220,51 @@ nav{
     flex-shrink: 0;
     flex-grow: 1;
 }
-.wave{
+.waveWrap:nth-child(2){
+    top: 320px;
+}
+.waveWrap:nth-child(3){
+    top: 896px;
+}
+.waveWrap:nth-child(4){
+    top: 1700px;
+}
+
+
+/* .wave{
     position: absolute;
     left: 0;
     width: 110%;
     display: block;
-    animation: waveMove 3s linear infinite;
-}
+    animation: waveMove 3s ease infinite alternate;
+} */
 
-.wave1{
+.wave{
     /* top: 282px; */
     width: 100vw;
-    height: 500px;
+    /* height: 500px; */
     max-width: 100vw;
     top: 0;
     z-index: 1;
     object-position: top left;
     object-fit: cover;
     transform: translateX(0);
+}
+/* .wave1{
     animation: waveTopMove 7s linear infinite;
 }
 
 .wave2{
-    top: 314px;
-    z-index: 3;
+    animation: waveTopMove 7s linear infinite;
 }
 
 .wave3{
-    top: 896px;
-    z-index: 4;
+    animation: waveTopMove 7s linear infinite;
 }
 
 .wave4{
-    bottom: 0;
-    z-index: 5;
-}
+    animation: waveTopMove 7s linear infinite;
+} */
 
 
 /* @keyframes waveMove{
@@ -261,7 +277,8 @@ nav{
     }
 } */
 
-@keyframes waveTopMove{
+
+/* @keyframes waveTopMove{
     0%{
         transform: translateX(0);
     }
@@ -269,8 +286,101 @@ nav{
     100%{
         transform: translateX(-100%);
     }
+} */
+
+
+.wave1{
+    animation: waveMove1 6s linear infinite;
 }
 
+.wave2{
+    animation: waveMove2 10s ease-in-out infinite;
+}
+
+.wave3{
+    animation: waveMove3 9s linear infinite;
+}
+
+.wave4{
+    animation: waveMove4 10s linear infinite;
+}
+
+@keyframes waveMove1{
+    0%{
+        transform: translateX(0) translateY(0);
+    }
+
+    50%{
+        transform: translateX(-50%) translateY(4px);
+    }
+
+    100%{
+        transform: translateX(-100%) translateY(0);
+    }
+}
+
+/* @keyframes waveMove2{
+    0%{
+        transform: translateX(0) translateY(0);
+    }
+
+    50%{
+        transform: translateX(-50%) translateY(-3px);
+    }
+
+    100%{
+        transform: translateX(-100%) translateY(0);
+    }
+} */
+ @keyframes waveMove2{
+    0%{
+        transform: translateX(0) translateY(0);
+    }
+
+    20%{
+        transform: translateX(-10%) translateY(2px);
+    }
+
+    45%{
+        transform: translateX(-40%) translateY(-2px);
+    }
+
+    70%{
+        transform: translateX(-75%) translateY(2px);
+    }
+
+    100%{
+        transform: translateX(-100%) translateY(0);
+    }
+}
+
+@keyframes waveMove3{
+    0%{
+        transform: translateX(0) translateY(0);
+    }
+
+    50%{
+        transform: translateX(-50%) translateY(3px);
+    }
+
+    100%{
+        transform: translateX(-100%) translateY(0);
+    }
+}
+
+@keyframes waveMove4{
+    0%{
+        transform: translateX(0) translateY(0);
+    }
+
+    50%{
+        transform: translateX(-50%) translateY(-2px);
+    }
+
+    100%{
+        transform: translateX(-100%) translateY(0);
+    }
+}
 
 /* .wave-wrap{
     position: absolute;

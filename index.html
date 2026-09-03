@@ -2,11 +2,14 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru&family=Sawarabi+Mincho&family=Zen+Kurenaido&display=swap" rel="stylesheet">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/ress.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/index.css">
-    <title>HOME</title>
+    <title>広場</title>
     <script src="js/header.js" defer></script>
     <script src="js/fish.js" defer></script>
 </head>
@@ -51,7 +54,7 @@
                 </a>
             </div>
             <div class="nav_button">
-                <a href="#">
+                <a href="chat.html">
                     <img src="img/chat.png" alt="トーク">
                     <p>トーク</p>
                 </a>
@@ -66,12 +69,21 @@
     </nav>
     <div class="ocean">
         <div class="waveWrap">
-            <img src="img/wave.png" class="wave1" alt="">
-            <img src="img/wave.png" class="wave1" alt="">
+            <img src="img/wave.png" class="wave wave1" alt="">
+            <img src="img/wave.png" class="wave wave1" alt="">
         </div>
-        <img src="img/top.png" class="wave wave2">
-        <img src="img/medium.png" class="wave wave3">
-        <img src="img/bottom.png" class="wave wave4">
+        <div class="waveWrap">
+            <img src="img/top.png" class="wave wave2" alt="">
+            <img src="img/top.png" class="wave wave2" alt="">
+        </div>
+        <div class="waveWrap">
+            <img src="img/medium.png" class="wave wave3">
+            <img src="img/medium.png" class="wave wave3">
+        </div>
+        <div class="waveWrap">
+            <img src="img/bottom.png" class="wave wave4">
+            <img src="img/bottom.png" class="wave wave4">
+        </div>
     </div>
 
     <div class="boat">
@@ -83,11 +95,316 @@
         </div>
     </div>
 
-    <div class="question-fishes">
+    <!-- <div class="question-fishes">
         <img src="img/fish/fish1.png" class="fish question-fish1" alt="">
         <img src="img/fish/fish2.png" class="fish question-fish2" alt="">
         <img src="img/fish/fish3.png" class="fish question-fish3" alt="">
+    </div> -->
+
+    <div class="fish-item theme-fish1">
+
+        <img src="img/fish/fish1.png" class="fish" alt="">
+
+        <div class="bubble">
+            <span class="username">かすみ</span>
+            <p>SHISHAMO</p>
+        </div>
     </div>
 
+    <div class="fish-item theme-fish2">
+
+        <img src="img/fish/fish2.png" class="fish" alt="">
+
+        <div class="bubble">
+            <span class="username">あき</span>
+            <p>back Number</p>
+        </div>
+    </div>
+
+    <div class="fish-item theme-fish3">
+        <img src="img/fish/fish3.png" class="fish" alt="">
+
+        <div class="bubble">
+            <span class="username">りか</span>
+            <p>Vaundy</p>
+        </div>
+    </div>
+
+    <div class="fish-item theme-fish4">
+        <img src="img/fish/fish4.png" class="fish" alt="">
+
+        <div class="bubble">
+            <span class="username">ゆか</span>
+            <p>King Gnu</p>
+        </div>
+    </div>
+
+    <div class="fish-item theme-fish5">
+        <img src="img/fish/fish5.png" class="fish" alt="">
+
+        <div class="bubble">
+            <span class="username">さら</span>
+            <p>星野源</p>
+        </div>
+    </div>
+
+    <div class="fish-item theme-fish6">
+        <img src="img/fish/fish6.png" class="fish" alt="">
+
+        <div class="bubble">
+            <span class="username">みか</span>
+            <p>藤井風</p>
+        </div>
+    </div>
+
+
+    <div class="fish-item interest-fish1"
+        data-detail="おいしいお肉を食べに行きたい！一緒に行ける人を募集しています。"
+        data-image="img/yakiniku.png"
+        data-people="0/2"
+        data-days="あと3日">
+
+        <img src="img/fish/fish1.png" class="fish" alt="">
+
+        <div class="icon-bubble">
+            <img src="img/food.png" alt="">
+        </div>
+
+        <div class="interest-bubble">
+            <span class="username">しほ</span>
+            <p>焼肉キングに行きたい！</p>
+        </div>
+    </div>
+
+    <div class="fish-item interest-fish2"
+        data-detail="チケット代は1900円なので誰か行こー"
+        data-image="img/jiburi.png"
+        data-people="0/1"
+        data-days="あと7日">
+
+        <img src="img/fish/fish2.png" class="fish" alt="">
+
+        <div class="icon-bubble">
+            <img src="img/museum.png" alt="">
+        </div>
+
+        <div class="interest-bubble">
+            <span class="username">さら</span>
+            <p>ジブリパーク展に行きたい</p>
+        </div>
+    </div>
+
+    <div class="fish-item interest-fish3"
+        data-detail="イルカとシャチを見に行きたい"
+        data-image=""
+        data-people="0/1"
+        data-days="あと9日">
+
+        <img src="img/fish/fish3.png" class="fish" alt="">
+
+        <div class="icon-bubble">
+            <img src="img/aquarium.png" alt="">
+        </div>
+
+        <div class="interest-bubble">
+            <span class="username">にいな</span>
+            <p>水族館に行きたい</p>
+        </div>
+    </div>
+
+    <div class="fish-item interest-fish4"
+        data-detail="猫の細道を散歩したい"
+        data-image="img/onomiti.png"
+        data-people="0/2"
+        data-days="あと20日">
+
+        <img src="img/fish/fish4.png" class="fish" alt="">
+
+        <div class="icon-bubble">
+            <img src="img/trip.png" alt="">
+        </div>
+
+        <div class="interest-bubble">
+            <span class="username">りか</span>
+            <p>尾道を観光したい</p>
+        </div>
+    </div>
+
+    <div class="fish-item interest-fish5"
+        data-detail="チケット1枚余ってるから誰か一緒に行こう!"
+        data-image="img/fes.png"
+        data-people="0/1"
+        data-days="あと20日">
+
+        <img src="img/fish/fish5.png" class="fish" alt="">
+
+        <div class="icon-bubble">
+            <img src="img/music.png" alt="">
+        </div>
+
+        <div class="interest-bubble">
+            <span class="username">ノア</span>
+            <p>メトロックに行きたい</p>
+        </div>
+    </div>
+
+    <div class="fish-item interest-fish6"
+        data-detail="第二弾の特典が欲しい"
+        data-image=""
+        data-people="0/1"
+        data-days="あと7日">
+
+        <img src="img/fish/fish6.png" class="fish" alt="">
+
+        <div class="icon-bubble">
+            <img src="img/cinema.png" alt="">
+        </div>
+
+        <div class="interest-bubble">
+            <span class="username">さき</span>
+            <p>ちいかわの映画を見たい</p>
+        </div>
+    </div>
+
+
+
+
+<!-- 一層目のモーダル -->
+<div class="modal-overlay" id="themeModal">
+
+    <div class="modal-content">
+
+        <!-- 投稿内容 -->
+        <div class="modal-bubble">
+
+            <div class="modal-user">
+            <img src="img/icon.png" class="modal-avatar" alt="">               
+            <span class="modal-username"></span>
+            </div>
+
+            <p class="modal-text"></p>
+
+        </div>
+
+
+        <!-- 魚 -->
+        <img
+            src="img/fish/fish1.png"
+            class="modal-fish"
+            alt=""
+        >
+
+
+        <!-- リアクション・コメント -->
+        <div class="reaction-area">
+
+            <div class="comment-box">
+                <span>コメントを追加</span>
+            </div>
+
+            <button class="reaction-btn" data-reaction="いいね">
+                <img src="img/good.png" alt="">
+                <span>いいね</span>
+            </button>
+
+            <button class="reaction-btn" data-reaction="行きたい">
+                <img src="img/go.png" alt="">
+                <span>行きたい</span>
+            </button>
+
+            <button class="reaction-btn" data-reaction="気になる">
+                <img src="img/interest.png" alt="">
+                <span>気になる</span>
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- 二層目の詳細＋リアクションモーダル -->
+<div class="modal-overlay" id="interestModal">
+
+    <div class="modal-content interest-modal-content">
+
+        <!-- ユーザー情報 -->
+        <div class="modal-bubble interest-modal-bubble">
+
+            <div class="modal-user">
+                <img src="img/icon.png" class="modal-avatar" alt="">
+                <span class="modal-username" id="interestModalUsername"></span>
+            </div>
+
+            <!-- 行きたい・やりたいこと -->
+            <p class="modal-text" id="interestModalTitle"></p>
+
+            <!-- 詳細文 -->
+            <p class="modal-detail" id="interestModalDetail"></p>
+
+            <!-- 投稿画像 -->
+            <img
+                src=""
+                class="modal-post-image"
+                id="interestModalImage"
+                alt=""
+            >
+
+            <!-- 募集人数・掲載終了 -->
+            <div class="modal-info">
+
+                <span>
+                    募集人数
+                    <strong id="interestModalPeople"></strong>
+                </span>
+
+                <span>
+                    掲載終了まで
+                    <strong id="interestModalDays"></strong>
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- 魚 -->
+        <img
+            src=""
+            class="modal-fish"
+            id="interestModalFish"
+            alt=""
+        >
+
+
+        <!-- コメント＋リアクション -->
+        <div class="reaction-area">
+
+            <div class="comment-box">
+                <span>コメントを追加</span>
+            </div>
+
+            <button class="reaction-btn" data-reaction="いいね">
+                <img src="img/good.png" alt="">
+                <span>いいね</span>
+            </button>
+
+            <button class="reaction-btn" data-reaction="行きたい">
+                <img src="img/go.png" alt="">
+                <span>行きたい</span>
+            </button>
+
+            <button class="reaction-btn" data-reaction="気になる">
+                <img src="img/interest.png" alt="">
+                <span>気になる</span>
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
 </body>
 </html>

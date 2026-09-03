@@ -1,3 +1,7 @@
+body{
+    
+}
+
 /* .boat{
     position: absolute;
     top: 220px;
@@ -40,6 +44,19 @@
 .boat-img{
     width: 186px;
     display: block;
+}
+.boat-img{
+    animation: boatFloat 3s ease-in-out infinite;
+}
+
+@keyframes boatFloat{
+    0%, 100%{
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50%{
+        transform: translateY(-6px) rotate(1.5deg);
+    }
 }
 
 /* 煙全体 */
@@ -88,15 +105,15 @@
 
 
 
-.question-fishes{
+/* .question-fishes{
     position: absolute;
-    top: 260px;   /* 船と同じ高さからスタート */
+    top: 260px;  
     left: 0;
     width: 100%;
     z-index: 10;
 }
-
-.fish{
+/* 船と同じ高さからスタート */
+/* .fish{
     position: absolute;
 }
 
@@ -116,4 +133,746 @@
     width: 80px;
     top: 330px;
     left: 30px;
+} */ 
+
+/* 魚と吹き出しをまとめる */
+.fish-item{
+    position: absolute;
+    z-index: 10;
+    /* display: flex; */
+}
+
+.fish-item p{
+    font-style: medium;
+}
+
+/* 魚 */
+.fish{
+    display: block;
+    width: 120px;
+}
+
+.bubble{
+    position: absolute;
+    left: 0;
+    top: -66px;
+    /* bottom: 80px;
+    left: 10px; */
+
+    background: #fff;
+    border-radius: 12px;
+
+    padding: 5px 10px 8px;
+    flex-grow: 1;
+    flex-shrink: 1;
+    /* min-width: 52px;
+    width: 100px;
+    max-width: 150px; */
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    box-sizing: border-box;
+}
+
+/* ユーザー名 */
+.username{
+    font-size: 10px;
+    /* font-weight: 500; */
+    color: #565656;
+    margin-bottom: 5px;
+}
+
+/* 曲名 */
+.bubble p{
+    /* border: solid 1px tomato; */
+    margin: 0;
+    font-size: 13px;
+    font-weight: bold;
+    color: #565656;
+    line-height: 1.2;
+    /* word-break: break-all; */
+    /* overflow-wrap: ; */
+    /* white-space: nowrap; */
+
+
+    /* display: -webkit-box; */
+    /* -webkit-line-clamp: 2; 最大2行 */
+    /* -webkit-box-orient: vertical; */
+
+    /* overflow: hidden; */
+    /* white-space: normal; */
+}
+
+/* 大きい丸 */
+.bubble::before{
+    content:"";
+    position:absolute;
+    width:15px;
+    height:15px;
+    border-radius:50%;
+    background:#fff;
+
+    left:14px;
+    bottom:-4px;
+    z-index: -1;
+}
+
+/* 小さい丸 */
+.bubble::after{
+    content:"";
+    position:absolute;
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:#fff;
+
+    left:18px;
+    bottom:-17px;
+}
+
+
+
+
+/* .theme-fish1{
+    top: 650px;
+    left: 280px;
+}
+
+.theme-fish2{
+    top: 900px;
+    left: 45px;
+}
+
+.theme-fish3{
+    top: 882px;
+    left: 312px;
+    img{
+        width: 114px;
+        height: 76px;
+    }
+}
+
+.theme-fish4{
+    top: 724px;
+    left: 144px;
+    img{
+        width: 94px;
+        height: 79px;
+    }
+}
+
+
+.theme-fish5{
+    top: 582px;
+    left: -30px;
+    img{
+        width: 117px;
+        height: 80px;
+    }
+}
+
+.theme-fish6{
+    top: 538px;
+    left: 85px;
+    img{
+        width: 148px;
+        height: 75px;
+    }
+} */
+
+
+/* 一層目の魚 */
+.theme-fish1{
+    top: 650px;
+    left: 280px;
+}
+
+.theme-fish2{
+    top: 900px;
+    left: 45px;
+}
+
+.theme-fish3{
+    top: 900px;
+    left: 350px;
+
+    img{
+        width: 114px;
+        height: 76px;
+    }
+}
+
+.theme-fish4{
+    top: 750px;
+    left: 120px;
+
+    img{
+        width: 94px;
+        height: 79px;
+    }
+}
+
+.theme-fish5{
+    top: 590px;
+    left: -30px;
+
+    img{
+        width: 117px;
+        height: 80px;
+    }
+}
+
+.theme-fish6{
+    top: 530px;
+    left: 120px;
+
+    img{
+        width: 148px;
+        height: 75px;
+    }
+}
+
+
+
+/* ========================================
+   一層目を長押ししたときのブルブル
+======================================== */
+
+.fish-item.catching{
+    animation: catching 0.12s linear infinite;
+}
+
+
+@keyframes catching{
+
+    0%{
+        transform: rotate(0deg);
+    }
+
+    25%{
+        transform: rotate(-5deg);
+    }
+
+    50%{
+        transform: rotate(5deg);
+    }
+
+    75%{
+        transform: rotate(-5deg);
+    }
+
+    100%{
+        transform: rotate(0deg);
+    }
+
+}
+
+
+/* ========================================
+   一層目 モーダル
+======================================== */
+
+.modal-overlay{
+    position: fixed;
+    inset: 0;
+
+    display: none;
+
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(201, 236, 238, 0.9);    
+    z-index: 1000;
+}
+
+
+/* モーダル表示 */
+.modal-overlay.active{
+    display: flex;
+}
+
+
+/* モーダル全体 */
+.modal-content{
+    position: relative;
+
+    width: 100%;
+    height: 320px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+
+/* ========================================
+   投稿内容の吹き出し
+======================================== */
+
+.modal-bubble{
+    position: relative;
+
+    background: #fff;
+
+    border-radius: 15px;
+
+    min-height: 65px;
+
+    padding: 10px 12px;
+
+    box-sizing: border-box;
+    transform: translateY(30px);
+}
+
+
+/* ユーザー */
+.modal-user{
+    display: flex;
+    align-items: center;
+
+    gap: 5px;
+
+    margin-bottom: 7px;
+}
+
+
+/* アイコン */
+.modal-avatar{
+    width: 24px;
+    height: 24px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* ユーザー名 */
+.modal-username{
+    font-size: 16px;
+    color: #565656;
+}
+
+
+/* 投稿内容 */
+.modal-text{
+    margin: 0;
+    font-size: 18px;
+    padding-left: 28px;
+    font-weight: bold;
+
+    color: #565656;
+}
+
+
+/* ========================================
+   吹き出しの丸
+======================================== */
+
+
+
+
+.modal-bubble::before{
+    content:"";
+    position:absolute;
+    width:20px;
+    height:20px;
+    border-radius:50%;
+    background:#fff;
+
+    left:14px;
+    bottom:-7px;
+}
+
+/* 小さい丸 */
+.modal-bubble::after{
+    content:"";
+    position:absolute;
+    width:12px;
+    height:12px;
+    border-radius:50%;
+    background:#fff;
+
+    left:20px;
+    bottom:-26px;
+}
+
+
+
+/* ========================================
+   モーダルの魚
+======================================== */
+
+.modal-fish{
+    width: 160px;
+
+    display: block;
+
+    margin-top: 5px;
+}
+
+
+/* ========================================
+   コメント＋リアクション
+======================================== */
+
+.reaction-area{
+    width: 100%;
+
+    max-width: 330px;
+
+    height: 44px;
+
+    background: #fff;
+
+    border-radius: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 5px 10px;
+
+    box-sizing: border-box;
+}
+
+
+/* コメント */
+.comment-box{
+    flex: 1;
+
+    color: #aaa;
+
+    font-size: 11px;
+
+    padding-left: 10px;
+}
+
+
+/* リアクションボタン */
+.reaction-btn{
+    width: 45px;
+
+    border: none;
+
+    background: none;
+
+    padding: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    cursor: pointer;
+}
+
+
+.reaction-btn img{
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+/* 文字 */
+.reaction-btn span{
+    font-size: 7px;
+
+    color: #565656;
+
+    margin-top: 1px;
+}
+
+
+
+
+/* 二層目 */
+
+.interest-fish1{
+    top: 1676px;
+    left: 110px;
+}
+
+.interest-fish2{
+    top: 1522px;
+    left: 254px;
+}
+
+.interest-fish3{
+    top: 1156px;
+    left: 15px;
+    img{
+        width: 114px;
+        height: 76px;
+    }
+}
+
+.interest-fish4{
+    top: 1454px;
+    left: 15px;
+    img{
+        width: 94px;
+        height: 79px;
+    }
+}
+
+
+.interest-fish5{
+    top: 1304px;
+    left: 140px;
+    img{
+        width: 117px;
+        height: 80px;
+    }
+}
+
+
+.interest-fish6{
+    top: 1140px;
+    left: 246px;
+    img{
+        width: 148px;
+        height: 75px;
+    }
+}
+
+
+
+
+/* 二層目のアイコン吹き出し */
+/* 二層目のアイコン */
+.icon-bubble{
+    position: absolute;
+    left: 50%;
+    top: -60px;
+    transform: translateX(-50%);
+
+    width: 70px;
+
+    cursor: pointer;
+
+    animation: iconFloat 1.8s ease-in-out infinite;
+}
+
+.icon-bubble img{
+    display: block;
+    width: 54px;
+    height: 55px;
+}
+
+@keyframes iconFloat{
+    0%{
+        transform: translateX(-50%) translateY(0);
+    }
+
+    50%{
+        transform: translateX(-50%) translateY(-5px);
+    }
+
+    100%{
+        transform: translateX(-50%) translateY(0);
+    }
+}
+
+/* 押している間だけ少し小さくする */
+.icon-bubble:active{
+    animation: iconPush 0.25s ease;
+}
+
+@keyframes iconPush{
+
+    0%{
+        transform: translateX(-50%) scale(1);
+    }
+
+    50%{
+        transform: translateX(-50%) scale(1.15);
+    }
+
+    100%{
+        transform: translateX(-50%) scale(1);
+    }
+
+}
+
+
+
+/* 最初は詳細を隠す */
+.interest-bubble{
+    /* 最初は非表示 */
+    position: absolute;
+    left: 0;
+    top: -70px;
+    /* bottom: 80px;
+    left: 10px; */
+
+    background: #fff;
+    border-radius: 12px;
+
+    padding: 5px 10px 8px;
+    flex-grow: 1;
+    flex-shrink: 1;
+    /* min-width: 52px;
+    width: 100px;
+    max-width: 150px; */
+
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+
+    box-sizing: border-box;
+}
+
+/* 大きい丸 */
+.interest-bubble::before{
+    content: "";
+    position: absolute;
+
+    width: 15px;
+    height: 15px;
+
+    border-radius: 50%;
+    background: #fff;
+
+    left: 14px;
+    bottom: -4px;
+}
+
+
+.username{
+    font-size: 10px;
+    /* font-weight: 500; */
+    color: #565656;
+    margin-bottom: 5px;
+}
+
+/* 曲名 */
+.interest-bubble p{
+    margin: 0;
+    font-size: 13px;
+    font-weight: bold;
+    color: #565656;
+    line-height: 1.2;
+}
+
+
+/* 小さい丸 */
+.interest-bubble::after{
+    content: "";
+    position: absolute;
+
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+    background: #fff;
+
+    left: 18px;
+    bottom: -17px;
+}
+
+
+/* アイコンを消して詳細文を表示させる */
+.fish-item.interest-open .icon-bubble{
+    display: none;
+}
+
+
+.fish-item.interest-open .interest-bubble{
+    display: flex;
+}
+
+
+
+/* ========================================
+   二層目モーダル
+======================================== */
+
+.interest-modal-content{
+    height: auto;
+    max-height: calc(100vh - 40px);
+    justify-content: flex-start;
+    box-sizing: border-box;
+}
+.interest-modal-content .modal-fish{
+    margin-top: 50px;
+}
+
+.interest-modal-bubble{
+    width: 330px;
+    height: auto;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+
+    transform: translateY(0);
+}
+
+/* 詳細文 */
+.modal-detail{
+    margin: 8px 0 0;
+    padding-left: 28px;
+    margin-right: 14px;
+
+    font-size: 13px;
+    line-height: 1.5;
+
+    color: #565656;
+}
+
+
+/* 投稿画像 */
+.modal-post-image{
+    display: none;
+    width: auto;
+    max-width: 250px;
+    max-height: 32vh;
+    height: auto;
+    object-fit: contain;
+    margin: 10px auto 0;
+}
+
+/* 募集人数・残り期間 */
+.modal-info{
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+
+    margin-top: 14px;
+    margin-right: 14px;
+
+    font-size: 10px;
+    color: #565656;
+}
+
+.modal-info strong{
+    color: #ff6b6b;
+    font-weight: bold;
+}
+
+.interest-modal-content .reaction-area{
+    margin-top: 40px;
+}
+
+.interest-modal-bubble::before{
+    left: 50px;
+    width: 56px;
+    height:36px;
+    bottom: -10px;
+}
+
+.interest-modal-bubble::after{
+    left: 70px;
+    width: 18px;
+    height: 18px;
+    margin-top: 10px;
+    bottom: -36px;
+}
+
+/* 情報を一旦隠しておく */
+.interest-data{
+    display: none;
 }

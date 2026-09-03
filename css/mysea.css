@@ -1,0 +1,143 @@
+.boat{
+    position: absolute;
+    top: 260px;
+    left: -20px;
+    width: 180px;
+    z-index: 2;
+}
+
+.boat-img{
+    width: 186px;
+    display: block;
+}
+
+/* 煙全体 */
+.smokebox{
+    position: absolute;
+    top: -15px;
+    left: 126px;
+}
+
+/* 煙画像 */
+.boat-smoke{
+    width: 268px;
+    display: block;
+    /* border: 1px solid tomato; */
+}
+
+/* 「今週のお題」 */
+.theme{
+    position: absolute;
+    top: 26px;
+    left: 58px;
+    transform: translateX(-50%);
+
+    margin: 0;
+    font-size: 10px;
+    color: #565656;
+    /* border: solid 1px seagreen; */
+}
+
+/* タイトル */
+.theme-title{
+    position: absolute;
+    top: 40px;
+    left: 142px;
+    transform: translateX(-50%);
+
+    margin: 0;
+    width: 250px;
+
+    text-align: center;
+    font-size: 14px;
+    color: #565656;
+    /* border: solid 1px rgb(83, 64, 224); */
+}
+
+
+.fish-item{
+    position: absolute;
+    /* border: solid 1px tomato; */
+    z-index: 10;
+}
+
+/* 魚 */
+.fish{
+    display: block;
+    width: 120px;
+}
+
+.bubble{
+    position: absolute;
+    bottom: 115%;
+    left: 20px;
+
+    background: #fff;
+    border-radius: 14px;
+
+    padding: 6px 8px 7px;
+
+    min-width: 52px;
+    max-width: 90px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    box-sizing: border-box;
+}
+
+/* ユーザー名 */
+.username{
+    font-size: 10px;
+    font-weight: 500;
+    color: #565656;
+    margin-bottom: 2px;
+}
+
+/* 曲名 */
+.bubble p{
+    margin: 0;
+    font-size: 13px;
+    font-weight: bold;
+    color: #565656;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+/* 大きい丸 */
+.bubble::before{
+    content:"";
+    position:absolute;
+    width:15px;
+    height:15px;
+    border-radius:50%;
+    background:#fff;
+
+    left:14px;
+    bottom:-5px;
+}
+
+/* 小さい丸 */
+.bubble::after{
+    content:"";
+    position:absolute;
+    width:7px;
+    height:7px;
+    border-radius:50%;
+    background:#fff;
+
+    left:18px;
+    bottom:-17px;
+}
+.theme-fish1{
+    top: 700px;
+    left: 140px;
+}
+
+
+.theme-fish2{
+    top: 1400px;
+    left: 140px;
+}
+
